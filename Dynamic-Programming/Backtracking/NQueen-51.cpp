@@ -21,13 +21,11 @@ public:
             if (col[c] || diag1[row - c + n - 1] || diag2[row + c])
                 continue;
 
-            // Đặt quân hậu
             board[row][c] = 'Q';
             col[c] = diag1[row - c + n - 1] = diag2[row + c] = true;
 
             backtrack(row + 1, n, col, diag1, diag2);
 
-            // Hoàn tác
             board[row][c] = '.';
             col[c] = diag1[row - c + n - 1] = diag2[row + c] = false;
         }
