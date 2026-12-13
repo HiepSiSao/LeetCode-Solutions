@@ -18,8 +18,6 @@ public:
         }
 
         for (int c = 0; c < n; c++) {
-            // diag1: row - c + n - 1 nằm trong [0, 2n-2]
-            // diag2: row + c nằm trong [0, 2n-2]
             if (col[c] || diag1[row - c + n - 1] || diag2[row + c])
                 continue;
 
